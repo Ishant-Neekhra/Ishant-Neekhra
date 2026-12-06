@@ -11,7 +11,7 @@
 ## 🌱 Currently Learning
 
 - Java
-- Python
+- DSA
 - Git & GitHub
 - AI Fundamentals
 - Software Development
